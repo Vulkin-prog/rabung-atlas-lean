@@ -1,0 +1,1824 @@
+{
+  "ResidueAtlas.Allowed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.BinarySign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/RootCode.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Bound": {
+    "axioms": [],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Boundary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Certificate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.ClassLimit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Frobenius.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Covariant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Frobenius.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.CubicCode": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Binary.lean",
+    "kind": "abbrev"
+  },
+  "ResidueAtlas.Cyclic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Explains": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ResidueAtlas/NormRank.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Exponent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Continuation.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Flat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Identities.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Free": {
+    "axioms": [],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.NormGeneration": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Diagonal.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Ordinary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Pass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Threshold.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Punctured": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Quadratic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Identities.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.RationalClasses": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ResidueAtlas/NormRank.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Results.amplification": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.atlas_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.both_roots": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.code_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.cubic_generation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.cubic_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.endpoint_79": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.finish_run": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.fourth_obstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.free_bits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.inside_word": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.level_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.ninth_569704789": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.obstruction_98641": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.odd_propagate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.orbit_coefficient": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.orbit_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.parity_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.propagate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.quartic_generation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.remove_common": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.root_syndrome": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.sandwich": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.ten_propagate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.two_constants": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.Results.uniform_triples": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.RingBound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Stable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Ten": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Continuation.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Varied": {
+    "axioms": [],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.Window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.additive_fibres": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Triples.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.affine_bits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Triples.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.amplification": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Law.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.atlas_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Threshold.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.both_roots": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Continuation.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.boundary_asymmetric": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Edge.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.boundary_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Edge.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.boundary_symmetric": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Edge.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.cast_nonzero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Windows.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.certificate_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Bounds.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.certificate_palette": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Bounds.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.code_dimension": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Binary.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.code_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Marked.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.code_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Binary.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.code_squares": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/CodeIdentities.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.constant_code": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Triples.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.cubicCommon": {
+    "axioms": [],
+    "file": "ResidueAtlas/NormProofs.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.cubicFactors": {
+    "axioms": [],
+    "file": "ResidueAtlas/NormProofs.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.cubic_generation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/NormProofs.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.cubic_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Law.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.cubic_reduction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Diagonal.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.cubic_squares": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/NormProofs.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.cyclic_from_pass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Windows.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.diagonal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Diagonal.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.dual_axes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Parity.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.dual_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Parity.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.edgeSize": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.empirical": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Frobenius.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.endpoint_79": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Ordinary.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.equal_lifts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Marked.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.even_character": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Identities.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.even_label": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Edge.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.even_of_odd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Continuation.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.event_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Frobenius.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.extend": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.extend_basis": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Parity.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.extend_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Lift.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.extend_nonzero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Lift.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.finish_run": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Endpoints.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.finite_exponent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Witnesses.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.flat_ne_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Propagation.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.force_phase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Propagation.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.forced_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Continuation.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.fourth_obstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Triples.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.free_bits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/FreeBits.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.free_boundary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Lift.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.free_of_certificate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Bounds.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.free_ordinary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Lift.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.free_varied": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Lift.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.growing_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Bounds.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.identities": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Identities.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.inside_word": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Ordinary.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.isolate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Triples.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.lastChoices": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/FreeBits.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.last_card": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/FreeBits.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.left_prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Edge.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.level": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Threshold.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.level_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Threshold.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.level_min": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Threshold.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.lift_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Lift.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.lucas_list": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/FastPower.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.marked": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Frobenius.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.marked_central": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Frobenius.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.marked_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Marked.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.marked_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Frobenius.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.mirror": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Continuation.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.mpow": {
+    "axioms": [],
+    "file": "ResidueAtlas/FastPower.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.mpow_cast": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/FastPower.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.mpow_val": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/FastPower.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.ninth_569704789": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Witnesses.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.norm_rank": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/NormRank.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.norm_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Diagonal.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.norm₃": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ResidueAtlas/NormRank.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.norm₄": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ResidueAtlas/NormRank.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.obstruction_98641": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Witnesses.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.occurs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Frobenius.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.occurs_central": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Frobenius.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.odd_propagate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Continuation.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.odd_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Continuation.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.one_sided": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/NormRank.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.orbit_coefficient": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Marked.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.orbit_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Frobenius.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.ordinary_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Threshold.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.palette": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Bounds.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.parityMap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Binary.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.parity_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Parity.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.partner": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Propagation.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.pass_exists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Edge.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.pass_free": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Lift.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.pass_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Windows.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.pass_punctured": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Windows.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Model.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.power_one_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/FastPower.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.power_stable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Bounds.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prefix_cut": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Threshold.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prefix_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Edge.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_10099": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_1033": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_11": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_137": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_1453": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_1567": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_17": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_17209": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_1779238511": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_2": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_211": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_23": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_239": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_277": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_29": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_3": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_3173249399": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_3836617441": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_43": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_5": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_520717": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_5501": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_569704789": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_6199": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_7": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.prime_98641": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Primes.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.probeWord": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Binary.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.probe_separates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Binary.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.probe_valid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Binary.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.product_class": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/NormRank.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.propagate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Propagation.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.punctured_free": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Lift.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.punctured_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Windows.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.punctured_relabel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Bounds.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.quarticCommon": {
+    "axioms": [],
+    "file": "ResidueAtlas/NormProofs.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.quarticFactors": {
+    "axioms": [],
+    "file": "ResidueAtlas/NormProofs.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.quartic_generation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/NormProofs.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.quartic_reduction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Diagonal.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.quartic_squares": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/NormProofs.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.rabung_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Lift.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.remove_common": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Reduction.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.right_prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Edge.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.ring_of_certificate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Bounds.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.root_syndrome": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/RootCode.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.sandwich": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Threshold.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.separator": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Triples.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Identities.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.shift_nonvanishing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Ordinary.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.shift_nonzero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Windows.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.skip_stops": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Continuation.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.square_in_span": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/NormRank.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.syndrome": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Binary.lean",
+    "kind": "def"
+  },
+  "ResidueAtlas.syndrome_surjective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Binary.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.ten_fifth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Continuation.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.ten_propagate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Continuation.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.triple_surjective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Triples.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.two_constants": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Triples.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.uniform_triples": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Triples.lean",
+    "kind": "theorem"
+  },
+  "ResidueAtlas.window_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ResidueAtlas/Windows.lean",
+    "kind": "theorem"
+  }
+}

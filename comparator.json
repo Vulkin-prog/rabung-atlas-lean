@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ResidueAtlas.Results.level_iff",
+    "ResidueAtlas.Results.atlas_bound",
+    "ResidueAtlas.Results.sandwich",
+    "ResidueAtlas.Results.orbit_law",
+    "ResidueAtlas.Results.orbit_coefficient",
+    "ResidueAtlas.Results.propagate",
+    "ResidueAtlas.Results.odd_propagate",
+    "ResidueAtlas.Results.ten_propagate",
+    "ResidueAtlas.Results.both_roots",
+    "ResidueAtlas.Results.inside_word",
+    "ResidueAtlas.Results.endpoint_79",
+    "ResidueAtlas.Results.obstruction_98641",
+    "ResidueAtlas.Results.ninth_569704789",
+    "ResidueAtlas.Results.root_syndrome",
+    "ResidueAtlas.Results.code_size",
+    "ResidueAtlas.Results.uniform_triples",
+    "ResidueAtlas.Results.fourth_obstruction",
+    "ResidueAtlas.Results.finish_run",
+    "ResidueAtlas.Results.two_constants",
+    "ResidueAtlas.Results.amplification",
+    "ResidueAtlas.Results.cubic_law",
+    "ResidueAtlas.Results.remove_common",
+    "ResidueAtlas.Results.cubic_generation",
+    "ResidueAtlas.Results.quartic_generation",
+    "ResidueAtlas.Results.parity_form",
+    "ResidueAtlas.Results.free_bits"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

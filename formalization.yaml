@@ -1,0 +1,70 @@
+version: v0.4
+project:
+  name: Power-residue atlas, local codes and conditional laws
+  description: Exact profile criterion, quadratic propagation, binary code, parity form, finite-group
+    counting and reductions for the two norm kernels. The arithmetic realization of the class groups
+    and the prime-density input remain external.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  - math.CO
+sources:
+- title: 'Arithmetic structure in a complete atlas of power-residue runs below 2^32 : Rabung profiles,
+    Kummer densities, norm dependencies, and local codes'
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.23339668
+  type: paper
+  relationship: formalizes
+  location: Proposition 2.1, Lemma 6.1, Proposition 7.1, Theorem 8.1, Proposition 9.1, Theorem 10.1 and
+    Lemma 10.2.
+  note: Partial coverage. Theorems on prime populations retain explicit analytic and arithmetic hypotheses.
+    Norm generation is reduced to comparison data for reduced square-class spaces.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Develop a kernel-checked formalization of the article and distinguish new extensions,
+      reductions and reproducible computations.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: Agent cross-check with the seven numbered results, with an independent arithmetic replay for
+    selected finite certificates.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences:
+  - Proposition 7.1 and Proposition 9.1 assume class-function equidistribution and finite Galois or Kummer
+    data. The arithmetic specialization and natural-density theorem are open.
+  - Theorem 10.1 is proved for identified conjugate blocks after quotient by the common classes, with
+    upper single and lower total rank bounds and norm comparison as hypotheses. Arithmetic verification
+    by a separate program is evidence only.
+  - Theorem 8.1 and Lemma 10.2 use more general fields. The ten-site test, the sharper nonwrapping bound
+    and a proof of triple uniformity by separation are additional.
+  - The complete computational census, empirical claims, full arithmetic classifications and appendices
+    are outside the proved scope.

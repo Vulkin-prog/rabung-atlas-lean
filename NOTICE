@@ -1,0 +1,17 @@
+Power-residue atlas
+Brice Pouly
+
+The modules Model, Windows, Lift, Edge, Bounds and FastPower in
+ResidueAtlas and scripts/prime_proofs.py adapt the Apache-2.0 code of
+Brice Pouly's Rabung certificates project at
+https://github.com/Vulkin-prog/rabung-certificates-lean/tree/3fd43e4b4aea1749084fdca0b8c279683894d2b6
+The namespace, imports and prime targets have been adjusted for this
+independent build.
+
+The source of the mathematical statements, certificate data and headings
+is Brice Pouly, Arithmetic structure in a complete atlas of power-residue
+runs below 2^32, https://doi.org/10.5281/zenodo.23339668, CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). The statements have been
+translated into Lean. Selected data are represented by integer identities,
+parity equations and validation results. The source archive is unchanged.
+The software is distributed under Apache-2.0.
