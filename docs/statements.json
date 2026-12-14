@@ -1,0 +1,108 @@
+[
+  {
+    "env": "proposition",
+    "source": "rabung_atlas_v1_publication/paper/PAPER_EN.tex",
+    "start": 190,
+    "end": 195,
+    "labels": [
+      "prop:rabung"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "PAPER_EN.pdf",
+    "page": 3,
+    "number": "Proposition 2.1",
+    "sha256": "c1ec5f16c153a82fa994a4ecabc1b7736a3354d9edf100b7cda0f0fe91b41b28"
+  },
+  {
+    "env": "lemma",
+    "source": "rabung_atlas_v1_publication/paper/PAPER_EN.tex",
+    "start": 862,
+    "end": 868,
+    "labels": [
+      "lem:sandwich"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "PAPER_EN.pdf",
+    "page": 12,
+    "number": "Lemma 6.1",
+    "sha256": "ef8dec7f901f02ae44b1992af4adb5717b7352ee2efe2664606d977d81a462e1"
+  },
+  {
+    "env": "proposition",
+    "source": "rabung_atlas_v1_publication/paper/PAPER_EN.tex",
+    "start": 915,
+    "end": 930,
+    "labels": [
+      "prop:orbit",
+      "eq:orbit"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "PAPER_EN.pdf",
+    "page": 12,
+    "number": "Proposition 7.1",
+    "sha256": "9d9194d17ccc92723b2852e9cecd82d6e76e9b1a4d8ba9300a81e914051ea25f"
+  },
+  {
+    "env": "theorem",
+    "source": "rabung_atlas_v1_publication/paper/PAPER_EN.tex",
+    "start": 988,
+    "end": 1001,
+    "labels": [
+      "thm:propagation"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "PAPER_EN.pdf",
+    "page": 13,
+    "number": "Theorem 8.1",
+    "sha256": "c978457cccac19f73bc2e6908ecca351d27f690f61ba7cd63d84cfee9442da5d"
+  },
+  {
+    "env": "proposition",
+    "source": "rabung_atlas_v1_publication/paper/PAPER_EN.tex",
+    "start": 1125,
+    "end": 1129,
+    "labels": [
+      "prop:uniformcode"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "PAPER_EN.pdf",
+    "page": 15,
+    "number": "Proposition 9.1",
+    "sha256": "06d5f7f70f55e8b621a6b815b2ac0d94fa30ed8086b59ef27e9d0beeb710194b"
+  },
+  {
+    "env": "theorem",
+    "source": "rabung_atlas_v1_publication/paper/PAPER_EN.tex",
+    "start": 1289,
+    "end": 1294,
+    "labels": [
+      "thm:norms"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "PAPER_EN.pdf",
+    "page": 18,
+    "number": "Theorem 10.1",
+    "sha256": "9c32f16ee98b01c47fd477c7b4debc91dfa437e71e173cd3ea1a96282dfcd3e5"
+  },
+  {
+    "env": "lemma",
+    "source": "rabung_atlas_v1_publication/paper/PAPER_EN.tex",
+    "start": 1380,
+    "end": 1392,
+    "labels": [
+      "lem:parityform"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "PAPER_EN.pdf",
+    "page": 19,
+    "number": "Lemma 10.2",
+    "sha256": "7645cd4c3cb96feb9985af9c6183ce8659cfe46d1453e29016d4b7c78cf4776b"
+  }
+]

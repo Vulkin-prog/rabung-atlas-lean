@@ -1,0 +1,25 @@
+{
+  "id": 23339668,
+  "title": "Arithmetic structure in a complete atlas of power-residue runs below 2^32 : Rabung profiles, Kummer densities, norm dependencies, and local codes",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.23339668",
+  "conceptdoi": "10.5281/zenodo.23339667",
+  "publication_date": "2026-10-13",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "PAPER_EN.pdf",
+      "url": "https://zenodo.org/api/records/23339668/files/PAPER_EN.pdf/content",
+      "size": 540363,
+      "checksum": "md5:bbdf2af69d27d723ee167a594676da1e",
+      "sha256": "fd7d179dd73ffe664938ebc630dbb413ce5c3105cec1f443bba9a474e9da1cf9"
+    },
+    {
+      "filename": "rabung_atlas_v1_publication.zip",
+      "url": "https://zenodo.org/api/records/23339668/files/rabung_atlas_v1_publication.zip/content",
+      "size": 55457316,
+      "checksum": "md5:0b566ad83d5923a8f6e5066968f8ffb7",
+      "sha256": "d58de8c1c4fba4dcce538e909145c8fd5ee6c75469feecb0367c35be9ea2d309"
+    }
+  ]
+}
