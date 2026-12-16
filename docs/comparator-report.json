@@ -10,21 +10,21 @@
    {"output":
     {"proc":
      {"stdout":
-      "[anonymous]:thmDecl _private.ResidueAtlas.Binary.0.ResidueAtlas.probe_separates._proof_1_1: lean4lean took 3312\nchecked 23599 declarations\n",
+      "[anonymous]:thmDecl _private.ResidueAtlas.Binary.0.ResidueAtlas.probe_separates._proof_1_1: lean4lean took 4191\nchecked 23638 declarations\n",
       "stderr": ""}},
     "judgement": "success"},
    "con-ron":
    {"output":
     {"proc":
-     {"stdout": "con-ron: accepted 23602 declarations (--verified)\n",
+     {"stdout": "con-ron: accepted 23641 declarations (--verified)\n",
       "stderr": ""}},
     "judgement": "success"},
    "con-leche":
    {"output":
     {"proc":
-     {"stdout": "con-leche: accepted 23602 declarations (--verified)\n",
+     {"stdout": "con-leche: accepted 23641 declarations (--verified)\n",
       "stderr":
-      "con-leche: stats: phases: parse 0.4s (index 0.0s), check 6.5s\ncon-leche: stats: check pool: 6.540s wall, 5 workers, 23602 records, busy 20.725s (63.3%); tail 2.994s after the last start, 5 busy then, 3.040s worker-time in it (20.3%)\ncon-leche: stats: peak RSS 0.49 GiB\n"}},
+      "con-leche: stats: phases: parse 0.8s (index 0.0s), check 10.6s\ncon-leche: stats: check pool: 10.651s wall, 5 workers, 23641 records, busy 39.761s (74.6%); tail 3.387s after the last start, 5 busy then, 3.523s worker-time in it (20.8%)\ncon-leche: stats: peak RSS 0.48 GiB\n"}},
     "judgement": "success"},
    "Lean paranoid":
    {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
@@ -73,14 +73,14 @@
   {"output":
    {"proc":
     {"stdout":
-     "✔ [4093/4129] Built ResidueAtlas.FastPower (1.1s)\n✔ [4095/4131] Built ResidueAtlas.Model (1.2s)\n✔ [4097/4133] Built ResidueAtlas.Parity (1.6s)\n✔ [4099/4133] Built ResidueAtlas.Identities (1.0s)\n✔ [4103/4139] Built ResidueAtlas.Windows (1.2s)\n✔ [4105/4139] Built ResidueAtlas.Primes (1.3s)\n✔ [4612/4658] Built ResidueAtlas.FreeBits (1.6s)\n✔ [4614/4658] Built ResidueAtlas.Propagation (1.9s)\n✔ [4615/4658] Built ResidueAtlas.Lift (1.7s)\n✔ [4618/4658] Built ResidueAtlas.Frobenius (1.6s)\n✔ [4620/4658] Built ResidueAtlas.CodeIdentities (2.3s)\n✔ [4621/4658] Built ResidueAtlas.Continuation (1.4s)\n✔ [4623/4658] Built ResidueAtlas.Diagonal (1.6s)\n✔ [4626/4658] Built ResidueAtlas.Marked (1.3s)\n✔ [4627/4658] Built ResidueAtlas.Edge (1.4s)\n✔ [4630/4658] Built ResidueAtlas.Reduction (1.5s)\n✔ [4632/4658] Built ResidueAtlas.Bounds (1.2s)\n✔ [4634/4658] Built ResidueAtlas.NormRank (1.4s)\n✔ [4636/4658] Built ResidueAtlas.Ordinary (1.2s)\n✔ [4638/4658] Built ResidueAtlas.Threshold (1.4s)\n✔ [4640/4658] Built ResidueAtlas.Witnesses (1.2s)\n✔ [4642/4658] Built ResidueAtlas.NormProofs (2.4s)\n✔ [4644/4658] Built ResidueAtlas.Binary (8.5s)\n✔ [4646/4658] Built ResidueAtlas.Triples (1.2s)\n✔ [4648/4658] Built ResidueAtlas.Endpoints (1.3s)\n✔ [4650/4658] Built ResidueAtlas.RootCode (3.1s)\n✔ [4652/4658] Built ResidueAtlas.Law (1.6s)\n✔ [4654/4658] Built ResidueAtlas (720ms)\n✔ [4656/4658] Built Solution (1.8s)\nBuild completed successfully (4658 jobs).\n",
+     "✔ [4090/4123] Built ResidueAtlas.FastPower (1.2s)\n✔ [4096/4133] Built ResidueAtlas.Primes (1.4s)\n✔ [4101/4137] Built ResidueAtlas.Parity (1.4s)\n✔ [4103/4137] Built ResidueAtlas.FreeBits (1.1s)\n✔ [4104/4137] Built ResidueAtlas.Identities (1.9s)\n✔ [4105/4139] Built ResidueAtlas.Model (837ms)\n✔ [4111/4139] Built ResidueAtlas.Binary (14s)\n✔ [4112/4139] Built ResidueAtlas.Diagonal (1.2s)\n✔ [4113/4139] Built ResidueAtlas.Propagation (1.7s)\n✔ [4114/4147] Built ResidueAtlas.Windows (1.2s)\n✔ [4122/4147] Built ResidueAtlas.NormRank (2.4s)\n✔ [4123/4147] Built ResidueAtlas.Continuation (2.6s)\n✔ [4124/4147] Built ResidueAtlas.Lift (1.8s)\n✔ [4132/4147] Built ResidueAtlas.NormProofs (2.7s)\n✔ [4133/4149] Built ResidueAtlas.Edge (2.0s)\n✔ [4139/4151] Built ResidueAtlas.Bounds (1.4s)\n✔ [4143/4151] Built ResidueAtlas.Ordinary (1.7s)\n✔ [4144/4155] Built ResidueAtlas.Threshold (3.8s)\n✔ [4150/4225] Built ResidueAtlas.Witnesses (1.2s)\n✔ [4648/4674] Built ResidueAtlas.CodeIdentities (2.3s)\n✔ [4651/4674] Built ResidueAtlas.Reduction (1.6s)\n✔ [4657/4674] Built ResidueAtlas.RootCode (2.7s)\n✔ [4660/4674] Built ResidueAtlas.Frobenius (1.1s)\n✔ [4662/4674] Built ResidueAtlas.Marked (963ms)\n✔ [4664/4674] Built ResidueAtlas.Triples (1.7s)\n✔ [4666/4674] Built ResidueAtlas.Endpoints (1.3s)\n✔ [4667/4674] Built ResidueAtlas.Law (1.0s)\n✔ [4670/4674] Built ResidueAtlas (1.1s)\n✔ [4672/4674] Built Solution (1.6s)\nBuild completed successfully (4674 jobs).\n",
      "stderr": ""}},
    "judgement": "success"},
   "build_challenge":
   {"output":
    {"proc":
     {"stdout":
-     "⚠ [4591/4593] Built Challenge (2.2s)\nwarning: Challenge.lean:150:8: declaration uses `sorry`\nwarning: Challenge.lean:154:8: declaration uses `sorry`\nwarning: Challenge.lean:159:8: declaration uses `sorry`\nwarning: Challenge.lean:165:8: declaration uses `sorry`\nwarning: Challenge.lean:174:8: declaration uses `sorry`\nwarning: Challenge.lean:179:8: declaration uses `sorry`\nwarning: Challenge.lean:185:8: declaration uses `sorry`\nwarning: Challenge.lean:189:8: declaration uses `sorry`\nwarning: Challenge.lean:193:8: declaration uses `sorry`\nwarning: Challenge.lean:197:8: declaration uses `sorry`\nwarning: Challenge.lean:201:8: declaration uses `sorry`\nwarning: Challenge.lean:205:8: declaration uses `sorry`\nwarning: Challenge.lean:212:8: declaration uses `sorry`\nwarning: Challenge.lean:218:8: declaration uses `sorry`\nwarning: Challenge.lean:224:8: declaration uses `sorry`\nwarning: Challenge.lean:227:8: declaration uses `sorry`\nwarning: Challenge.lean:232:8: declaration uses `sorry`\nwarning: Challenge.lean:236:8: declaration uses `sorry`\nwarning: Challenge.lean:241:8: declaration uses `sorry`\nwarning: Challenge.lean:245:8: declaration uses `sorry`\nwarning: Challenge.lean:251:8: declaration uses `sorry`\nwarning: Challenge.lean:261:8: declaration uses `sorry`\nwarning: Challenge.lean:268:8: declaration uses `sorry`\nwarning: Challenge.lean:276:8: declaration uses `sorry`\nwarning: Challenge.lean:285:8: declaration uses `sorry`\nwarning: Challenge.lean:293:8: declaration uses `sorry`\nBuild completed successfully (4593 jobs).\n",
+     "⚠ [4607/4609] Built Challenge (2.7s)\nwarning: Challenge.lean:150:8: declaration uses `sorry`\nwarning: Challenge.lean:154:8: declaration uses `sorry`\nwarning: Challenge.lean:159:8: declaration uses `sorry`\nwarning: Challenge.lean:165:8: declaration uses `sorry`\nwarning: Challenge.lean:174:8: declaration uses `sorry`\nwarning: Challenge.lean:179:8: declaration uses `sorry`\nwarning: Challenge.lean:185:8: declaration uses `sorry`\nwarning: Challenge.lean:189:8: declaration uses `sorry`\nwarning: Challenge.lean:193:8: declaration uses `sorry`\nwarning: Challenge.lean:197:8: declaration uses `sorry`\nwarning: Challenge.lean:201:8: declaration uses `sorry`\nwarning: Challenge.lean:205:8: declaration uses `sorry`\nwarning: Challenge.lean:212:8: declaration uses `sorry`\nwarning: Challenge.lean:218:8: declaration uses `sorry`\nwarning: Challenge.lean:224:8: declaration uses `sorry`\nwarning: Challenge.lean:227:8: declaration uses `sorry`\nwarning: Challenge.lean:232:8: declaration uses `sorry`\nwarning: Challenge.lean:236:8: declaration uses `sorry`\nwarning: Challenge.lean:241:8: declaration uses `sorry`\nwarning: Challenge.lean:245:8: declaration uses `sorry`\nwarning: Challenge.lean:251:8: declaration uses `sorry`\nwarning: Challenge.lean:261:8: declaration uses `sorry`\nwarning: Challenge.lean:268:8: declaration uses `sorry`\nwarning: Challenge.lean:276:8: declaration uses `sorry`\nwarning: Challenge.lean:285:8: declaration uses `sorry`\nwarning: Challenge.lean:293:8: declaration uses `sorry`\nBuild completed successfully (4609 jobs).\n",
      "stderr": ""}},
    "judgement": "success"}},
  "judgement": "accepted"}

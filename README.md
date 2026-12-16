@@ -1,6 +1,6 @@
 # Power-residue runs, norm dependencies and local codes
 
-Lean 4.37.0-rc2 formalization of [Brice Pouly's atlas](https://doi.org/10.5281/zenodo.23339668). **Partial.** Four numbered results have unconditional proofs in the paper's setting. Three have explicit arithmetic or analytic premises. The proposed [Palomar interface](Challenge.lean) contains 26 statements for a single record. The manuscript is unchanged and no submission has been made.
+Lean 4.37.0 formalization of [Brice Pouly's atlas](https://doi.org/10.5281/zenodo.23339668). **Partial.** Four numbered results have unconditional proofs in the paper's setting. Three have explicit arithmetic or analytic premises. The proposed [Palomar interface](Challenge.lean) contains 26 statements for a single record. The manuscript is unchanged and no submission has been made.
 
 | Paper | Formal development | Scope |
 |---|---|---|
